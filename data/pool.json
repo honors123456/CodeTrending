@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T18:54:40.477Z",
+ "updatedAt": "2026-11-29T07:10:17.983Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -12052,6 +12052,12 @@
   {
    "repo": "ESPARGOS/esp-sdr",
    "language": "c",
+   "firstSeen": "2026-11-29",
+   "lastSeenOnTrending": "2026-11-29"
+  },
+  {
+   "repo": "Ebony-Vinyl/dsh-our-free-model",
+   "language": "javascript",
    "firstSeen": "2026-11-29",
    "lastSeenOnTrending": "2026-11-29"
   }
