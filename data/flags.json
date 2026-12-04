@@ -1,104 +1,6 @@
 {
- "updatedAt": "2026-12-02T21:41:20.612Z",
+ "updatedAt": "2026-12-04T01:03:54.150Z",
  "flags": [
-  {
-   "repo": "GCWing/BitFun",
-   "flaggedAt": "2026-09-04T04:41:31.648Z",
-   "zScore": 15.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "Neroued/ninfer",
-   "flaggedAt": "2026-09-04T04:41:31.957Z",
-   "zScore": 4.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "JerryZLiu/Dayflow",
-   "flaggedAt": "2026-09-04T15:14:15.057Z",
-   "zScore": 12.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "anthropics/skills",
-   "flaggedAt": "2026-09-04T15:14:15.407Z",
-   "zScore": 5.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "firecracker-microvm/firecracker",
-   "flaggedAt": "2026-09-04T15:14:15.688Z",
-   "zScore": 3.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "alibaba/zvec",
-   "flaggedAt": "2026-09-04T15:14:15.911Z",
-   "zScore": 13.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "earthtojake/text-to-cad",
-   "flaggedAt": "2026-09-04T15:14:16.121Z",
-   "zScore": 4.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "fmhy/edit",
-   "flaggedAt": "2026-09-04T15:14:16.315Z",
-   "zScore": 6.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "IvanMurzak/Unity-MCP",
-   "flaggedAt": "2026-09-04T15:14:16.528Z",
-   "zScore": 6.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "sgl-project/sglang",
-   "flaggedAt": "2026-09-04T15:14:16.765Z",
-   "zScore": 19.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "CyberTimon/RapidRAW",
-   "flaggedAt": "2026-09-04T15:14:16.954Z",
-   "zScore": 4.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "flexprice/flexprice",
-   "flaggedAt": "2026-09-04T15:14:17.317Z",
-   "zScore": 4.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "vorssaint/vorssaint-utils",
-   "flaggedAt": "2026-09-04T15:14:17.540Z",
-   "zScore": 4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "alielsokary/CaskHub",
-   "flaggedAt": "2026-09-04T15:14:17.754Z",
-   "zScore": 4.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "iflytek/skillhub",
    "flaggedAt": "2026-09-05T04:39:11.942Z",
@@ -11751,6 +11653,132 @@
    "repo": "deskflow/deskflow",
    "flaggedAt": "2026-12-02T21:41:20.611Z",
    "zScore": 5.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "openai/codex-plugin-cc",
+   "flaggedAt": "2026-12-04T01:03:49.629Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "flaggedAt": "2026-12-04T01:03:49.903Z",
+   "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "TauricResearch/TradingAgents",
+   "flaggedAt": "2026-12-04T01:03:50.141Z",
+   "zScore": 4.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "BCUninstaller/Bulk-Crap-Uninstaller",
+   "flaggedAt": "2026-12-04T01:03:50.413Z",
+   "zScore": 3.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "hmjz100/LinkSwift",
+   "flaggedAt": "2026-12-04T01:03:50.667Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "cloudflare/workerd",
+   "flaggedAt": "2026-12-04T01:03:50.906Z",
+   "zScore": 18.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ayghri/i-have-adhd",
+   "flaggedAt": "2026-12-04T01:03:51.126Z",
+   "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "flaggedAt": "2026-12-04T01:03:51.546Z",
+   "zScore": 3.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "flaggedAt": "2026-12-04T01:03:51.765Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "spotify/portal-ai-plugins",
+   "flaggedAt": "2026-12-04T01:03:52.022Z",
+   "zScore": 59.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ethanplusai/sellbird",
+   "flaggedAt": "2026-12-04T01:03:52.268Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "windmill-labs/windmill",
+   "flaggedAt": "2026-12-04T01:03:52.537Z",
+   "zScore": 35.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "remoteintech/remote-jobs",
+   "flaggedAt": "2026-12-04T01:03:52.765Z",
+   "zScore": 6.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Jakeschincariol/instagram-agent-skill",
+   "flaggedAt": "2026-12-04T01:03:53.021Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "flaggedAt": "2026-12-04T01:03:53.312Z",
+   "zScore": 40.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ravindu644/Droidspaces-OSS",
+   "flaggedAt": "2026-12-04T01:03:53.694Z",
+   "zScore": 12.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "justshivv/Opentune",
+   "flaggedAt": "2026-12-04T01:03:53.896Z",
+   "zScore": 11.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google-labs-code/design.md",
+   "flaggedAt": "2026-12-04T01:03:54.150Z",
+   "zScore": 8.5,
    "newAccountShare": null,
    "confirmed": null
   }
