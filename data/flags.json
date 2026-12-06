@@ -1,34 +1,6 @@
 {
- "updatedAt": "2026-12-05T19:20:48.177Z",
+ "updatedAt": "2026-12-06T07:25:17.317Z",
  "flags": [
-  {
-   "repo": "microsoft/markitdown",
-   "flaggedAt": "2026-09-07T04:51:03.313Z",
-   "zScore": 5.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "ahujasid/blender-mcp",
-   "flaggedAt": "2026-09-07T04:51:03.524Z",
-   "zScore": 7.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "rorkai/App-Store-Connect-CLI",
-   "flaggedAt": "2026-09-07T04:51:03.682Z",
-   "zScore": 13.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "abue-ammar/tinycast",
-   "flaggedAt": "2026-09-07T04:51:03.840Z",
-   "zScore": 3.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "pascalorg/editor",
    "flaggedAt": "2026-09-07T16:37:14.672Z",
@@ -12262,6 +12234,27 @@
    "repo": "figma/mcp-server-guide",
    "flaggedAt": "2026-12-05T19:20:48.177Z",
    "zScore": 23,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "GyulyVGC/sniffnet",
+   "flaggedAt": "2026-12-06T07:25:16.959Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "flaggedAt": "2026-12-06T07:25:17.116Z",
+   "zScore": 5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "guohuiyuan/go-music-dl",
+   "flaggedAt": "2026-12-06T07:25:17.316Z",
+   "zScore": 3.8,
    "newAccountShare": null,
    "confirmed": null
   }

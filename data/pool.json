@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:12:47.068Z",
+ "updatedAt": "2026-12-06T07:18:26.045Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -11482,6 +11482,12 @@
   {
    "repo": "Automattic/woocommerce-payments",
    "language": "php",
+   "firstSeen": "2026-12-06",
+   "lastSeenOnTrending": "2026-12-06"
+  },
+  {
+   "repo": "HSSkyBoy/AppMarket",
+   "language": "kotlin",
    "firstSeen": "2026-12-06",
    "lastSeenOnTrending": "2026-12-06"
   }

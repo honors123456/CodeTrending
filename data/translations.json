@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:20:46.850Z",
+ "updatedAt": "2026-12-06T07:25:16.350Z",
  "entries": {
   "xbtlin/ai-berkshire": {
    "src": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
@@ -11084,6 +11084,10 @@
   "linguo2625469/workbuddy2api-panel": {
    "src": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
    "zh": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支"
+  },
+  "HSSkyBoy/AppMarket": {
+   "src": "开源多源的应用商店",
+   "zh": "开源多源的应用商店"
   }
  }
 }
