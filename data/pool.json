@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T19:13:26.314Z",
+ "updatedAt": "2026-12-07T07:55:29.494Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -3929,7 +3929,7 @@
    "repo": "opendatalab/MinerU",
    "language": "python",
    "firstSeen": "2026-07-06",
-   "lastSeenOnTrending": "2026-11-30"
+   "lastSeenOnTrending": "2026-12-07"
   },
   {
    "repo": "antirez/ds4",
@@ -4798,12 +4798,6 @@
   {
    "repo": "openvinotoolkit/openvino",
    "language": "cpp",
-   "firstSeen": "2026-08-22",
-   "lastSeenOnTrending": "2026-12-07"
-  },
-  {
-   "repo": "debpalash/VoiceStudio",
-   "language": "python",
    "firstSeen": "2026-08-22",
    "lastSeenOnTrending": "2026-12-07"
   },
@@ -10169,7 +10163,7 @@
    "repo": "LUC4N3X/Levyra-deepsound",
    "language": "kotlin",
    "firstSeen": "2026-11-30",
-   "lastSeenOnTrending": "2026-12-06"
+   "lastSeenOnTrending": "2026-12-07"
   },
   {
    "repo": "jaredgei/wow-forever-android",
@@ -10271,7 +10265,7 @@
    "repo": "elviscjn-cjn/antigravity-context-viewer",
    "language": "javascript",
    "firstSeen": "2026-12-04",
-   "lastSeenOnTrending": "2026-12-06"
+   "lastSeenOnTrending": "2026-12-07"
   },
   {
    "repo": "greensock/GSAP",
@@ -11458,6 +11452,18 @@
   {
    "repo": "server-status-project/server-status",
    "language": "php",
+   "firstSeen": "2026-12-07",
+   "lastSeenOnTrending": "2026-12-07"
+  },
+  {
+   "repo": "grapedjuice/ytm-rs",
+   "language": "rust",
+   "firstSeen": "2026-12-07",
+   "lastSeenOnTrending": "2026-12-07"
+  },
+  {
+   "repo": "jesdga95/basalt",
+   "language": "cpp",
    "firstSeen": "2026-12-07",
    "lastSeenOnTrending": "2026-12-07"
   }
