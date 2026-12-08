@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-08T00:32:53.636Z",
+ "updatedAt": "2026-12-08T15:32:08.002Z",
  "flags": [
-  {
-   "repo": "Automattic/harper",
-   "flaggedAt": "2026-09-09T04:48:50.324Z",
-   "zScore": 5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "marktext/marktext",
-   "flaggedAt": "2026-09-09T04:48:50.589Z",
-   "zScore": 3.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "netbirdio/netbird",
    "flaggedAt": "2026-09-09T15:32:05.865Z",
@@ -11933,6 +11919,139 @@
    "repo": "Panniantong/Agent-Reach",
    "flaggedAt": "2026-12-08T00:32:53.635Z",
    "zScore": 4.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "flaggedAt": "2026-12-08T15:32:04.699Z",
+   "zScore": 6.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "avelino/awesome-go",
+   "flaggedAt": "2026-12-08T15:32:04.883Z",
+   "zScore": 6.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Gentleman-Programming/gentle-ai",
+   "flaggedAt": "2026-12-08T15:32:05.067Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "nvbn/thefuck",
+   "flaggedAt": "2026-12-08T15:32:05.300Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "librepods-org/librepods",
+   "flaggedAt": "2026-12-08T15:32:05.444Z",
+   "zScore": 7.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "helm/helm",
+   "flaggedAt": "2026-12-08T15:32:05.595Z",
+   "zScore": 11.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "prettier/prettier",
+   "flaggedAt": "2026-12-08T15:32:05.744Z",
+   "zScore": 33.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "jamiepine/voicebox",
+   "flaggedAt": "2026-12-08T15:32:06.006Z",
+   "zScore": 4.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "xtool-org/xtool",
+   "flaggedAt": "2026-12-08T15:32:06.286Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "thesysdev/openui",
+   "flaggedAt": "2026-12-08T15:32:06.461Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "CarterPerez-dev/Cybersecurity-Projects",
+   "flaggedAt": "2026-12-08T15:32:06.638Z",
+   "zScore": 10,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "langfuse/langfuse",
+   "flaggedAt": "2026-12-08T15:32:06.822Z",
+   "zScore": 3.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "realidkroo/Mochy-Music",
+   "flaggedAt": "2026-12-08T15:32:06.987Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "recastnavigation/recastnavigation",
+   "flaggedAt": "2026-12-08T15:32:07.160Z",
+   "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "FareedKhan-dev/kimi-k3-in-c",
+   "flaggedAt": "2026-12-08T15:32:07.320Z",
+   "zScore": 3.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "googlecolab/google-colab-cli",
+   "flaggedAt": "2026-12-08T15:32:07.508Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "a-ghorbani/pocketpal-ai",
+   "flaggedAt": "2026-12-08T15:32:07.686Z",
+   "zScore": 5.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google/elephant-goldfish-model",
+   "flaggedAt": "2026-12-08T15:32:07.853Z",
+   "zScore": 4.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "egoist/mygo",
+   "flaggedAt": "2026-12-08T15:32:08.001Z",
+   "zScore": 3.2,
    "newAccountShare": null,
    "confirmed": null
   }
