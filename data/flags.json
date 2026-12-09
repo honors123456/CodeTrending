@@ -1,76 +1,6 @@
 {
- "updatedAt": "2026-12-08T15:32:08.002Z",
+ "updatedAt": "2026-12-09T11:13:07.282Z",
  "flags": [
-  {
-   "repo": "netbirdio/netbird",
-   "flaggedAt": "2026-09-09T15:32:05.865Z",
-   "zScore": 4.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "facebook/zstd",
-   "flaggedAt": "2026-09-09T15:32:06.239Z",
-   "zScore": 9.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "browser-use/browser-use",
-   "flaggedAt": "2026-09-09T15:32:06.484Z",
-   "zScore": 3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "files-community/Files",
-   "flaggedAt": "2026-09-09T15:32:06.733Z",
-   "zScore": 12.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "AlexsJones/llmfit",
-   "flaggedAt": "2026-09-09T15:32:06.965Z",
-   "zScore": 3.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "herdrdev/herdr",
-   "flaggedAt": "2026-09-09T15:32:07.330Z",
-   "zScore": 5.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "JustVugg/colibri",
-   "flaggedAt": "2026-09-09T15:32:07.530Z",
-   "zScore": 4.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "slidevjs/slidev",
-   "flaggedAt": "2026-09-09T15:32:07.786Z",
-   "zScore": 14.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "vivizzz007/vivi-music",
-   "flaggedAt": "2026-09-10T04:59:26.165Z",
-   "zScore": 53.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "alphaXiv/OpenResearch",
-   "flaggedAt": "2026-09-10T04:59:26.550Z",
-   "zScore": 24.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "vercel-labs/skills",
    "flaggedAt": "2026-09-10T15:23:47.794Z",
@@ -12052,6 +11982,62 @@
    "repo": "egoist/mygo",
    "flaggedAt": "2026-12-08T15:32:08.001Z",
    "zScore": 3.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "prometheus/prometheus",
+   "flaggedAt": "2026-12-09T11:13:05.041Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "flaggedAt": "2026-12-09T11:13:05.413Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "juspay/hyperswitch",
+   "flaggedAt": "2026-12-09T11:13:05.678Z",
+   "zScore": 41,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ShareX/ShareX",
+   "flaggedAt": "2026-12-09T11:13:06.134Z",
+   "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "bannedbook/fanqiang",
+   "flaggedAt": "2026-12-09T11:13:06.338Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Free-TV/IPTV",
+   "flaggedAt": "2026-12-09T11:13:06.555Z",
+   "zScore": 5.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "goharbor/harbor",
+   "flaggedAt": "2026-12-09T11:13:06.902Z",
+   "zScore": 35.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "grafana/loki",
+   "flaggedAt": "2026-12-09T11:13:07.282Z",
+   "zScore": 15.1,
    "newAccountShare": null,
    "confirmed": null
   }
