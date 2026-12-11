@@ -1,90 +1,6 @@
 {
- "updatedAt": "2026-12-10T19:38:01.987Z",
+ "updatedAt": "2026-12-11T15:01:21.145Z",
  "flags": [
-  {
-   "repo": "raine/workmux",
-   "flaggedAt": "2026-09-12T04:53:06.809Z",
-   "zScore": 7.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "aria2/aria2",
-   "flaggedAt": "2026-09-12T04:53:07.053Z",
-   "zScore": 4.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "sepinf-inc/IPED",
-   "flaggedAt": "2026-09-12T04:53:07.265Z",
-   "zScore": 19.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "davila7/claude-code-templates",
-   "flaggedAt": "2026-09-12T14:21:53.255Z",
-   "zScore": 7.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "chthollyphile/folia-major",
-   "flaggedAt": "2026-09-12T14:21:53.410Z",
-   "zScore": 14.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "duixcom/Duix-Avatar",
-   "flaggedAt": "2026-09-12T14:21:53.562Z",
-   "zScore": 12,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "git-ai-project/git-ai",
-   "flaggedAt": "2026-09-12T14:21:53.748Z",
-   "zScore": 23.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "stanfordnlp/dspy",
-   "flaggedAt": "2026-09-12T14:21:53.920Z",
-   "zScore": 3.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "fleetbase/fleetbase",
-   "flaggedAt": "2026-09-12T14:21:54.083Z",
-   "zScore": 19,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "alibaba/open-code-review",
-   "flaggedAt": "2026-09-12T14:21:54.224Z",
-   "zScore": 8.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "max-sixty/worktrunk",
-   "flaggedAt": "2026-09-12T14:21:54.360Z",
-   "zScore": 6.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "jihe520/MathModelAgent",
-   "flaggedAt": "2026-09-12T14:21:54.531Z",
-   "zScore": 3.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "Untrivial-ai/agent-orchestrator",
    "flaggedAt": "2026-09-13T05:09:19.429Z",
@@ -11996,6 +11912,349 @@
    "repo": "weave-os/router",
    "flaggedAt": "2026-12-10T19:38:01.986Z",
    "zScore": 8.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "flaggedAt": "2026-12-11T15:01:11.636Z",
+   "zScore": 5.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "langflow-ai/langflow",
+   "flaggedAt": "2026-12-11T15:01:11.926Z",
+   "zScore": 5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "stablyai/orca",
+   "flaggedAt": "2026-12-11T15:01:12.110Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "charmbracelet/crush",
+   "flaggedAt": "2026-12-11T15:01:12.279Z",
+   "zScore": 9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "xiaojieonly/Ehviewer_CN_SXJ",
+   "flaggedAt": "2026-12-11T15:01:12.556Z",
+   "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ventoy/Ventoy",
+   "flaggedAt": "2026-12-11T15:01:12.830Z",
+   "zScore": 3.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "memstechtips/Winhance",
+   "flaggedAt": "2026-12-11T15:01:13.063Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "tiann/KernelSU",
+   "flaggedAt": "2026-12-11T15:01:13.208Z",
+   "zScore": 6.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "flaggedAt": "2026-12-11T15:01:13.375Z",
+   "zScore": 7.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "microsoft/markitdown",
+   "flaggedAt": "2026-12-11T15:01:13.591Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "flaggedAt": "2026-12-11T15:01:13.797Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "YunaiV/ruoyi-vue-pro",
+   "flaggedAt": "2026-12-11T15:01:13.936Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "files-community/Files",
+   "flaggedAt": "2026-12-11T15:01:14.175Z",
+   "zScore": 3.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "topjohnwu/Magisk",
+   "flaggedAt": "2026-12-11T15:01:14.360Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "gkd-kit/gkd",
+   "flaggedAt": "2026-12-11T15:01:14.521Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "RikkaApps/Shizuku",
+   "flaggedAt": "2026-12-11T15:01:14.838Z",
+   "zScore": 4.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "pppscn/SmsForwarder",
+   "flaggedAt": "2026-12-11T15:01:14.992Z",
+   "zScore": 3.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "github/github-mcp-server",
+   "flaggedAt": "2026-12-11T15:01:15.167Z",
+   "zScore": 5.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Wei-Shaw/sub2api",
+   "flaggedAt": "2026-12-11T15:01:15.323Z",
+   "zScore": 3.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "flaggedAt": "2026-12-11T15:01:15.478Z",
+   "zScore": 4.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "iOfficeAI/OfficeCLI",
+   "flaggedAt": "2026-12-11T15:01:15.647Z",
+   "zScore": 6.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "unclecode/crawl4ai",
+   "flaggedAt": "2026-12-11T15:01:15.805Z",
+   "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "volcengine/OpenViking",
+   "flaggedAt": "2026-12-11T15:01:15.953Z",
+   "zScore": 3.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "flaggedAt": "2026-12-11T15:01:16.165Z",
+   "zScore": 15.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "odysseus-dev/odysseus",
+   "flaggedAt": "2026-12-11T15:01:16.387Z",
+   "zScore": 12.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "cursor/plugins",
+   "flaggedAt": "2026-12-11T15:01:16.570Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "luolangaga/tubatools",
+   "flaggedAt": "2026-12-11T15:01:16.765Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "flaggedAt": "2026-12-11T15:01:16.937Z",
+   "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "OpenWhispr/openwhispr",
+   "flaggedAt": "2026-12-11T15:01:17.154Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "komi-store/komi-store",
+   "flaggedAt": "2026-12-11T15:01:17.353Z",
+   "zScore": 4.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "longbridge/gpui-kit",
+   "flaggedAt": "2026-12-11T15:01:17.539Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "flaggedAt": "2026-12-11T15:01:17.700Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google/ax",
+   "flaggedAt": "2026-12-11T15:01:17.921Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "LibreChat-AI/LibreChat",
+   "flaggedAt": "2026-12-11T15:01:18.081Z",
+   "zScore": 4.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "simdjson/simdjson",
+   "flaggedAt": "2026-12-11T15:01:18.283Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "garrytan/gbrain",
+   "flaggedAt": "2026-12-11T15:01:18.507Z",
+   "zScore": 4.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "harry0703/MangoDisk",
+   "flaggedAt": "2026-12-11T15:01:18.657Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ethanplusai/sellbird",
+   "flaggedAt": "2026-12-11T15:01:18.871Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "anomalyco/hex",
+   "flaggedAt": "2026-12-11T15:01:19.055Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ShayanAbbas1/dbdelve",
+   "flaggedAt": "2026-12-11T15:01:19.282Z",
+   "zScore": 9.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "QwenLM/qwen-code",
+   "flaggedAt": "2026-12-11T15:01:19.528Z",
+   "zScore": 3.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "jimmgreen/pulse",
+   "flaggedAt": "2026-12-11T15:01:19.674Z",
+   "zScore": 6.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "can1357/oh-my-pi",
+   "flaggedAt": "2026-12-11T15:01:19.817Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "slint-ui/slint",
+   "flaggedAt": "2026-12-11T15:01:19.959Z",
+   "zScore": 8.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "vercel-labs/json-render",
+   "flaggedAt": "2026-12-11T15:01:20.274Z",
+   "zScore": 8.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "opensandbox-group/OpenSandbox",
+   "flaggedAt": "2026-12-11T15:01:20.565Z",
+   "zScore": 5.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "SagerNet/sing-box",
+   "flaggedAt": "2026-12-11T15:01:20.749Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "langchain-ai/langgraph",
+   "flaggedAt": "2026-12-11T15:01:20.925Z",
+   "zScore": 4.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "flaggedAt": "2026-12-11T15:01:21.145Z",
+   "zScore": 3.2,
    "newAccountShare": null,
    "confirmed": null
   }
