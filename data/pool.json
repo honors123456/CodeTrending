@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T19:26:35.269Z",
+ "updatedAt": "2026-12-16T11:41:47.991Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -797,7 +797,7 @@
    "repo": "pointfreeco/swift-composable-architecture",
    "language": "swift",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-05"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "altic-dev/FluidVoice",
@@ -815,7 +815,7 @@
    "repo": "groue/GRDB.swift",
    "language": "swift",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "TelegramMessenger/Telegram-iOS",
@@ -893,7 +893,7 @@
    "repo": "laravel/ai",
    "language": "php",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-10"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "nextcloud/server",
@@ -905,13 +905,13 @@
    "repo": "shopware/shopware",
    "language": "php",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "mautic/mautic",
    "language": "php",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "woocommerce/woocommerce",
@@ -3533,7 +3533,7 @@
    "repo": "kanboard/kanboard",
    "language": "php",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "MISP/MISP",
@@ -3557,7 +3557,7 @@
    "repo": "librenms/librenms",
    "language": "php",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "Wei-Shaw/sub2api",
@@ -3659,7 +3659,7 @@
    "repo": "Dolibarr/dolibarr",
    "language": "php",
    "firstSeen": "2026-07-05",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "openemr/openemr",
@@ -3671,7 +3671,7 @@
    "repo": "magento/magento2",
    "language": "php",
    "firstSeen": "2026-07-05",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "nextcloud/all-in-one",
@@ -3707,7 +3707,7 @@
    "repo": "apache/fineract",
    "language": "java",
    "firstSeen": "2026-07-06",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "FCL-Team/FoldCraftLauncher",
@@ -3803,7 +3803,7 @@
    "repo": "t8y2/dbx",
    "language": "rust",
    "firstSeen": "2026-07-07",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "alibaba/spring-ai-alibaba",
@@ -3833,7 +3833,7 @@
    "repo": "zephyrproject-rtos/zephyr",
    "language": "c",
    "firstSeen": "2026-07-07",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "iOfficeAI/OfficeCLI",
@@ -3893,13 +3893,13 @@
    "repo": "quarkusio/quarkus",
    "language": "java",
    "firstSeen": "2026-07-08",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "openai/tart",
    "language": "swift",
    "firstSeen": "2026-07-08",
-   "lastSeenOnTrending": "2026-12-13"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "sozercan/kaset",
@@ -3911,7 +3911,7 @@
    "repo": "opensourcepos/opensourcepos",
    "language": "php",
    "firstSeen": "2026-07-08",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "unclecode/crawl4ai",
@@ -3977,7 +3977,7 @@
    "repo": "ImageMagick/ImageMagick",
    "language": "c",
    "firstSeen": "2026-07-10",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "vivizzz007/vivi-music",
@@ -4145,7 +4145,7 @@
    "repo": "superplanehq/superplane",
    "language": "go",
    "firstSeen": "2026-07-17",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "nats-io/nats-server",
@@ -4265,7 +4265,7 @@
    "repo": "gitleaks/gitleaks",
    "language": "go",
    "firstSeen": "2026-07-29",
-   "lastSeenOnTrending": "2026-11-18"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "esphome/esphome",
@@ -4379,7 +4379,7 @@
    "repo": "zalexdev/strykerapp",
    "language": "java",
    "firstSeen": "2026-08-16",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "coop-deluxe/sm64coopdx",
@@ -4535,7 +4535,7 @@
    "repo": "wshobson/agents",
    "language": "python",
    "firstSeen": "2026-08-28",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "bilawalsidhu/gods-eye-view",
@@ -4583,7 +4583,7 @@
    "repo": "yairm210/Unciv",
    "language": "kotlin",
    "firstSeen": "2026-08-30",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "martin-olivier/airgorah",
@@ -4643,13 +4643,13 @@
    "repo": "docker/compose",
    "language": "go",
    "firstSeen": "2026-09-02",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "CapSoftware/Cap",
    "language": "rust",
    "firstSeen": "2026-09-03",
-   "lastSeenOnTrending": "2026-11-17"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "longbridge/gpui-kit",
@@ -4727,7 +4727,7 @@
    "repo": "Atmosphere-NX/Atmosphere",
    "language": "cpp",
    "firstSeen": "2026-09-11",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "xtool-org/xtool",
@@ -4919,7 +4919,7 @@
    "repo": "envoyproxy/envoy",
    "language": "cpp",
    "firstSeen": "2026-09-26",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "AbdurazaaqMohammed/MP-Manager",
@@ -5459,7 +5459,7 @@
    "repo": "LibreHardwareMonitor/LibreHardwareMonitor",
    "language": "csharp",
    "firstSeen": "2026-10-23",
-   "lastSeenOnTrending": "2026-12-07"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "FujiwaraChoki/supoclip",
@@ -5471,7 +5471,7 @@
    "repo": "apache/tomcat",
    "language": "java",
    "firstSeen": "2026-10-24",
-   "lastSeenOnTrending": "2026-12-05"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "floci-io/floci",
@@ -5537,7 +5537,7 @@
    "repo": "EchoMusicApp/Echo-Music",
    "language": "kotlin",
    "firstSeen": "2026-10-25",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "subhra74/xdm",
@@ -5753,7 +5753,7 @@
    "repo": "apache/nuttx",
    "language": "c",
    "firstSeen": "2026-10-30",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "OpenTabletDriver/OpenTabletDriver",
@@ -7235,7 +7235,7 @@
    "repo": "xD3I/PZ_Optimization",
    "language": "java",
    "firstSeen": "2026-11-18",
-   "lastSeenOnTrending": "2026-11-18"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "gabime/spdlog",
@@ -7343,7 +7343,7 @@
    "repo": "vllm-project/vllm-ascend",
    "language": "python",
    "firstSeen": "2026-11-19",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "bojieli/ai-agent-book",
@@ -7355,7 +7355,7 @@
    "repo": "odoo/odoo",
    "language": "python",
    "firstSeen": "2026-11-19",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "Viren070/AIOStreams",
@@ -7373,7 +7373,7 @@
    "repo": "kyverno/kyverno",
    "language": "go",
    "firstSeen": "2026-11-19",
-   "lastSeenOnTrending": "2026-12-05"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "SaladDay/cc-switch-cli",
@@ -7445,7 +7445,7 @@
    "repo": "justshivv/Opentune",
    "language": "kotlin",
    "firstSeen": "2026-11-19",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "software-mansion/react-native-bottom-sheet",
@@ -7715,7 +7715,7 @@
    "repo": "ardia-browser/ardia",
    "language": "typescript",
    "firstSeen": "2026-11-23",
-   "lastSeenOnTrending": "2026-12-04"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "samuelgursky/davinci-resolve-mcp",
@@ -7727,7 +7727,7 @@
    "repo": "misakano7545/workbuddy2api-panel",
    "language": "go",
    "firstSeen": "2026-11-24",
-   "lastSeenOnTrending": "2026-12-06"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "qier222/YesPlayMusic",
@@ -8291,7 +8291,7 @@
    "repo": "karpathy/llama2.c",
    "language": "c",
    "firstSeen": "2026-12-04",
-   "lastSeenOnTrending": "2026-12-07"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "mbm110/MSN-GUARD",
@@ -8375,7 +8375,7 @@
    "repo": "openclaw/Peekaboo",
    "language": "swift",
    "firstSeen": "2026-12-04",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "crest-browser/Crest",
@@ -8705,7 +8705,7 @@
    "repo": "MorpheApp/morphe-manager",
    "language": "kotlin",
    "firstSeen": "2026-12-06",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "home-assistant/android",
@@ -8717,7 +8717,7 @@
    "repo": "DataDog/dd-sdk-android",
    "language": "kotlin",
    "firstSeen": "2026-12-06",
-   "lastSeenOnTrending": "2026-12-06"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "osfans/trime",
@@ -8747,7 +8747,7 @@
    "repo": "getsentry/sentry-cocoa",
    "language": "swift",
    "firstSeen": "2026-12-06",
-   "lastSeenOnTrending": "2026-12-06"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "stripe/stripe-ios",
@@ -8927,7 +8927,7 @@
    "repo": "open-telemetry/opentelemetry-collector",
    "language": "go",
    "firstSeen": "2026-12-07",
-   "lastSeenOnTrending": "2026-12-07"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "LootJunkieAzza/NVForever",
@@ -8963,7 +8963,7 @@
    "repo": "OpenRefine/OpenRefine",
    "language": "java",
    "firstSeen": "2026-12-07",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "Card-Forge/forge",
@@ -9449,7 +9449,7 @@
    "repo": "solidtime-io/solidtime",
    "language": "php",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "udaysharmadev/Gravitas",
@@ -9473,7 +9473,7 @@
    "repo": "apache/superset",
    "language": "python",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "DefectDojo/django-DefectDojo",
@@ -9515,7 +9515,7 @@
    "repo": "elastic/kibana",
    "language": "typescript",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "actions/setup-node",
@@ -9557,7 +9557,7 @@
    "repo": "go-gorm/gorm",
    "language": "go",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "containerd/containerd",
@@ -9575,7 +9575,7 @@
    "repo": "cockroachdb/cockroach",
    "language": "go",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-10"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "charmbracelet/glow",
@@ -9605,7 +9605,7 @@
    "repo": "neo4j/neo4j",
    "language": "java",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "Leviidev/Husk",
@@ -10037,7 +10037,7 @@
    "repo": "honojs/hono",
    "language": "typescript",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "MiniMax-AI/minimax-code",
@@ -10073,7 +10073,7 @@
    "repo": "bex-co/bex",
    "language": "go",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "grafana/alloy",
@@ -10193,13 +10193,13 @@
    "repo": "bmax121/APatch",
    "language": "kotlin",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-13"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "mozilla-mobile/firefox-ios",
    "language": "swift",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "FluidInference/FluidAudio",
@@ -10319,7 +10319,7 @@
    "repo": "netease-youdao/LobsterAI",
    "language": "typescript",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "twobirdsfly/Hentai-Park",
@@ -10379,7 +10379,7 @@
    "repo": "siderolabs/talos",
    "language": "go",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "juicedata/juicefs",
@@ -10403,7 +10403,7 @@
    "repo": "open-telemetry/opentelemetry-collector-contrib",
    "language": "go",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "ai-dynamo/dynamo",
@@ -10493,7 +10493,7 @@
    "repo": "d4rken-org/sdmaid-se",
    "language": "kotlin",
    "firstSeen": "2026-12-11",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "deniscerri/ytdlnis",
@@ -10595,7 +10595,7 @@
    "repo": "googlecolab/colab-mcp",
    "language": "python",
    "firstSeen": "2026-12-12",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "anthropics/defending-code-reference-harness",
@@ -10607,7 +10607,7 @@
    "repo": "Wan-Video/Wan2.2",
    "language": "python",
    "firstSeen": "2026-12-12",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "spin311/epic-free-games-claim",
@@ -10679,7 +10679,7 @@
    "repo": "garethgeorge/backrest",
    "language": "go",
    "firstSeen": "2026-12-12",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "redis/go-redis",
@@ -10787,7 +10787,7 @@
    "repo": "open-meteo/open-meteo",
    "language": "swift",
    "firstSeen": "2026-12-12",
-   "lastSeenOnTrending": "2026-12-13"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "omegaup/omegaup",
@@ -10811,7 +10811,7 @@
    "repo": "predis/predis",
    "language": "php",
    "firstSeen": "2026-12-12",
-   "lastSeenOnTrending": "2026-12-12"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "wp-media/wp-rocket",
@@ -10829,7 +10829,7 @@
    "repo": "google-research/timesfm",
    "language": "python",
    "firstSeen": "2026-12-13",
-   "lastSeenOnTrending": "2026-12-13"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "huggingface/trl",
@@ -11243,7 +11243,7 @@
    "repo": "File-New-Project/EarTrumpet",
    "language": "csharp",
    "firstSeen": "2026-12-14",
-   "lastSeenOnTrending": "2026-12-14"
+   "lastSeenOnTrending": "2026-12-16"
   },
   {
    "repo": "agupta07505/SmartIsland",
@@ -11524,6 +11524,300 @@
   {
    "repo": "h4ckf0r0day/obscura",
    "language": "rust",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "maboloshi/github-chinese",
+   "language": "javascript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "jonobr1/two.js",
+   "language": "javascript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "mattdesl/gifenc",
+   "language": "javascript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "DefiLlama/DefiLlama-Adapters",
+   "language": "javascript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "jamwithai/production-agentic-rag-course",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "beenuar/AiSOC",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "wagtail/wagtail",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "commaai/openpilot",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Zie619/n8n-workflows",
+   "language": "python",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "jitsi/jitsi-meet",
+   "language": "typescript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "ionic-team/ionic-framework",
+   "language": "typescript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "sqfcyily/deva",
+   "language": "typescript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "language": "typescript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "nuxt/nuxt",
+   "language": "typescript",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "sirupsen/logrus",
+   "language": "go",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "yreidev/workbuddy2api-panel",
+   "language": "go",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "argoproj/argo-rollouts",
+   "language": "go",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "grafana/gcx",
+   "language": "go",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "vllm-project/semantic-router",
+   "language": "go",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "serde-rs/serde",
+   "language": "rust",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "max-sixty/worktrunk",
+   "language": "rust",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "surrealdb/surrealdb",
+   "language": "rust",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "WebGoat/WebGoat",
+   "language": "java",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "apache/hertzbeat",
+   "language": "java",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "hiero-ledger/hiero-consensus-node",
+   "language": "java",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "OpenFeign/feign",
+   "language": "java",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "apache/pulsar",
+   "language": "java",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Zylann/godot_voxel",
+   "language": "cpp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "ERGO-Code/HiGHS",
+   "language": "cpp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "guillaumeblanc/ozz-animation",
+   "language": "cpp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "VirtualBox/virtualbox",
+   "language": "c",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "openucx/ucx",
+   "language": "c",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "systemd/systemd",
+   "language": "c",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "wolfSSL/wolfssl",
+   "language": "c",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Zaneris/passenger",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Facepunch/sbox-mounts",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "space-wizards/space-station-14",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "git-ecosystem/git-credential-manager",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "microsoft/aspire",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "gitextensions/gitextensions",
+   "language": "csharp",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Fate-Grand-Automata/FGA",
+   "language": "kotlin",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "capcom6/android-sms-gateway",
+   "language": "kotlin",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "scosman/Biscotti",
+   "language": "swift",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "simular-ai/Agent-S",
+   "language": "swift",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "farzaa/clicky",
+   "language": "swift",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "Sylius/Sylius",
+   "language": "php",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "opnsense/plugins",
+   "language": "php",
+   "firstSeen": "2026-12-16",
+   "lastSeenOnTrending": "2026-12-16"
+  },
+  {
+   "repo": "pelican/panel",
+   "language": "php",
    "firstSeen": "2026-12-16",
    "lastSeenOnTrending": "2026-12-16"
   }
