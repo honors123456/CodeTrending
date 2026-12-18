@@ -1,13 +1,6 @@
 {
- "updatedAt": "2026-12-17T17:17:27.310Z",
+ "updatedAt": "2026-12-18T05:13:25.896Z",
  "flags": [
-  {
-   "repo": "krillinai/OpenCreator",
-   "flaggedAt": "2026-09-19T05:02:52.795Z",
-   "zScore": 19,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "BuilderIO/agent-native",
    "flaggedAt": "2026-09-19T14:53:52.426Z",
@@ -11247,6 +11240,13 @@
    "repo": "vllm-project/vllm-ascend",
    "flaggedAt": "2026-12-17T17:17:27.309Z",
    "zScore": 13.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "seemoo-lab/openhaystack",
+   "flaggedAt": "2026-12-18T05:13:25.895Z",
+   "zScore": 21.3,
    "newAccountShare": null,
    "confirmed": null
   }
