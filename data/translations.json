@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:13:25.251Z",
+ "updatedAt": "2026-12-18T16:50:17.848Z",
  "entries": {
   "xbtlin/ai-berkshire": {
    "src": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
@@ -11200,6 +11200,10 @@
   "sun168567/cc-desk-tunnel": {
    "src": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
    "zh": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal"
+  },
+  "NORMAL-EX/LetRecovery": {
+   "src": "一款免费开源的 Windows 系统重装工具",
+   "zh": "一款免费开源的 Windows 系统重装工具"
   }
  }
 }
