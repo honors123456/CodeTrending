@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:03:04.852Z",
+ "updatedAt": "2026-12-19T15:59:17.011Z",
  "entries": {
   "xbtlin/ai-berkshire": {
    "src": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
@@ -10926,8 +10926,8 @@
    "zh": "基于Vue3 + WebRTC + Nodejs + Flutter搭建的远程桌面控制、游戏串流"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-   "src": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
-   "zh": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop."
+   "src": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+   "zh": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择"
   },
   "scholay-xsime/xsime": {
    "src": "XSIME / 犀术IME / 犀術IME — 心有灵犀，落笔见术。Cross-platform input method and text workbench, powered by Rime.",
@@ -11204,6 +11204,18 @@
   "NORMAL-EX/LetRecovery": {
    "src": "一款免费开源的 Windows 系统重装工具",
    "zh": "一款免费开源的 Windows 系统重装工具"
+  },
+  "chu0119/Pojun": {
+   "src": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+   "zh": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版"
+  },
+  "jeequan/jeepay": {
+   "src": "Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。",
+   "zh": "Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠道服务商和普通商户模式。已对接微信支付，支付宝，云闪付官方接口，支持聚合码支付。"
+  },
+  "Inginnng/EditHere": {
+   "src": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
+   "zh": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。"
   }
  }
 }
