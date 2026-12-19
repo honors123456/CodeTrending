@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:44:30.201Z",
+ "updatedAt": "2026-12-19T04:57:48.336Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -11692,6 +11692,12 @@
   {
    "repo": "remotion-dev/remotion",
    "language": "typescript",
+   "firstSeen": "2026-12-19",
+   "lastSeenOnTrending": "2026-12-19"
+  },
+  {
+   "repo": "meta/muse-gadget-sdk",
+   "language": "c",
    "firstSeen": "2026-12-19",
    "lastSeenOnTrending": "2026-12-19"
   }
