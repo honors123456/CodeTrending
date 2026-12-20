@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:59:20.641Z",
+ "updatedAt": "2026-12-20T04:52:42.093Z",
  "flags": [
   {
    "repo": "paperless-ngx/paperless-ngx",
@@ -11331,6 +11331,13 @@
    "repo": "1c7/chinese-independent-developer",
    "flaggedAt": "2026-12-19T15:59:20.640Z",
    "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "flaggedAt": "2026-12-20T04:52:42.092Z",
+   "zScore": 10.1,
    "newAccountShare": null,
    "confirmed": null
   }
