@@ -1,13 +1,6 @@
 {
- "updatedAt": "2026-12-20T04:52:42.093Z",
+ "updatedAt": "2026-12-20T16:13:48.676Z",
  "flags": [
-  {
-   "repo": "paperless-ngx/paperless-ngx",
-   "flaggedAt": "2026-09-21T05:19:40.111Z",
-   "zScore": 34,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "pacifio/atlas",
    "flaggedAt": "2026-09-21T17:28:01.629Z",
@@ -11338,6 +11331,41 @@
    "repo": "HKUDS/Vibe-Trading",
    "flaggedAt": "2026-12-20T04:52:42.092Z",
    "zScore": 10.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "hacksider/Deep-Live-Cam",
+   "flaggedAt": "2026-12-20T16:13:47.822Z",
+   "zScore": 6.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "flaggedAt": "2026-12-20T16:13:48.038Z",
+   "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "SnailSploit/Claude-Red",
+   "flaggedAt": "2026-12-20T16:13:48.199Z",
+   "zScore": 5.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "KittenML/KittenTTS",
+   "flaggedAt": "2026-12-20T16:13:48.454Z",
+   "zScore": 3.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "flaggedAt": "2026-12-20T16:13:48.675Z",
+   "zScore": 5.2,
    "newAccountShare": null,
    "confirmed": null
   }
