@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:11:45.556Z",
+ "updatedAt": "2026-12-22T06:34:57.084Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -8561,7 +8561,7 @@
    "repo": "sickn33/agentic-awesome-skills",
    "language": "python",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-21"
+   "lastSeenOnTrending": "2026-12-22"
   },
   {
    "repo": "nrwl/nx",
@@ -12238,6 +12238,12 @@
   {
    "repo": "nightscout/Trio",
    "language": "swift",
+   "firstSeen": "2026-12-22",
+   "lastSeenOnTrending": "2026-12-22"
+  },
+  {
+   "repo": "anomalyco/rune",
+   "language": "rust",
    "firstSeen": "2026-12-22",
    "lastSeenOnTrending": "2026-12-22"
   }

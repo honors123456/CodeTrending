@@ -1,34 +1,6 @@
 {
- "updatedAt": "2026-12-21T20:19:59.898Z",
+ "updatedAt": "2026-12-22T06:42:39.594Z",
  "flags": [
-  {
-   "repo": "soxoj/maigret",
-   "flaggedAt": "2026-09-23T05:10:15.370Z",
-   "zScore": 3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "farion1231/cc-switch",
-   "flaggedAt": "2026-09-23T05:10:15.673Z",
-   "zScore": 7.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "Dailin521/codex-provider-sync",
-   "flaggedAt": "2026-09-23T05:10:15.939Z",
-   "zScore": 8.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "marktext/marktext",
-   "flaggedAt": "2026-09-23T05:10:16.103Z",
-   "zScore": 5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "every-app/open-seo",
    "flaggedAt": "2026-09-23T15:55:43.191Z",
@@ -11163,6 +11135,55 @@
    "repo": "bohr109/cs329z-learning-notes",
    "flaggedAt": "2026-12-21T20:19:59.897Z",
    "zScore": 4.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "flaggedAt": "2026-12-22T06:42:38.191Z",
+   "zScore": 13.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "apple/container",
+   "flaggedAt": "2026-12-22T06:42:38.450Z",
+   "zScore": 21.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google/skills",
+   "flaggedAt": "2026-12-22T06:42:38.692Z",
+   "zScore": 3.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "colbymchenry/codegraph",
+   "flaggedAt": "2026-12-22T06:42:38.900Z",
+   "zScore": 4.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "dagger/dagger",
+   "flaggedAt": "2026-12-22T06:42:39.138Z",
+   "zScore": 51.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "flaggedAt": "2026-12-22T06:42:39.388Z",
+   "zScore": 5.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "grapedjuice/ytm-rs",
+   "flaggedAt": "2026-12-22T06:42:39.594Z",
+   "zScore": 3.4,
    "newAccountShare": null,
    "confirmed": null
   }
