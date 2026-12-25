@@ -1,62 +1,6 @@
 {
- "updatedAt": "2026-12-24T17:53:08.847Z",
+ "updatedAt": "2026-12-25T05:59:11.083Z",
  "flags": [
-  {
-   "repo": "zeux/meshoptimizer",
-   "flaggedAt": "2026-09-26T05:20:08.618Z",
-   "zScore": 20.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "anthropics/skills",
-   "flaggedAt": "2026-09-26T05:20:08.876Z",
-   "zScore": 3.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "bregman-arie/devops-exercises",
-   "flaggedAt": "2026-09-26T05:20:09.122Z",
-   "zScore": 6.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "coder/code-server",
-   "flaggedAt": "2026-09-26T05:20:09.362Z",
-   "zScore": 7.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "lightningpixel/modly",
-   "flaggedAt": "2026-09-26T05:20:09.579Z",
-   "zScore": 12.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "odoo/odoo",
-   "flaggedAt": "2026-09-26T05:20:09.834Z",
-   "zScore": 10.3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "anthropics/claude-plugins-official",
-   "flaggedAt": "2026-09-26T05:20:09.993Z",
-   "zScore": 8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "willfaust/Madeira",
-   "flaggedAt": "2026-09-26T05:20:10.143Z",
-   "zScore": 3.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "pytorch/pytorch",
    "flaggedAt": "2026-09-26T15:31:49.314Z",
@@ -11338,6 +11282,90 @@
    "repo": "emilkowalski/sonner",
    "flaggedAt": "2026-12-24T17:53:08.846Z",
    "zScore": 30.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "TelegramMessenger/Telegram-iOS",
+   "flaggedAt": "2026-12-25T05:59:09.011Z",
+   "zScore": 15.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "momenbasel/PureMac",
+   "flaggedAt": "2026-12-25T05:59:09.299Z",
+   "zScore": 4.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "flaggedAt": "2026-12-25T05:59:09.473Z",
+   "zScore": 9.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "stalwartlabs/stalwart",
+   "flaggedAt": "2026-12-25T05:59:09.625Z",
+   "zScore": 6.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "meta/astryx",
+   "flaggedAt": "2026-12-25T05:59:09.847Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "avenoxai/avenoxbeyin",
+   "flaggedAt": "2026-12-25T05:59:10.027Z",
+   "zScore": 4.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "margelo/nitro-ui",
+   "flaggedAt": "2026-12-25T05:59:10.254Z",
+   "zScore": 12.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "freqtrade/freqtrade",
+   "flaggedAt": "2026-12-25T05:59:10.417Z",
+   "zScore": 4.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "tr4m0ryp/tr4mpass",
+   "flaggedAt": "2026-12-25T05:59:10.588Z",
+   "zScore": 13.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "tanujnotes/Supernova",
+   "flaggedAt": "2026-12-25T05:59:10.720Z",
+   "zScore": 5.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "h4ckf0r0day/obscura",
+   "flaggedAt": "2026-12-25T05:59:10.895Z",
+   "zScore": 4.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Project-HAMi/HAMi",
+   "flaggedAt": "2026-12-25T05:59:11.082Z",
+   "zScore": 13.1,
    "newAccountShare": null,
    "confirmed": null
   }

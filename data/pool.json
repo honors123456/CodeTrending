@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T17:40:15.461Z",
+ "updatedAt": "2026-12-25T05:47:20.293Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -13048,6 +13048,12 @@
   {
    "repo": "fw867/hypercar",
    "language": "kotlin",
+   "firstSeen": "2026-12-25",
+   "lastSeenOnTrending": "2026-12-25"
+  },
+  {
+   "repo": "Minglink/dsh-infinite-gen-5",
+   "language": "javascript",
    "firstSeen": "2026-12-25",
    "lastSeenOnTrending": "2026-12-25"
   }
