@@ -1,27 +1,6 @@
 {
- "updatedAt": "2026-12-26T05:54:50.333Z",
+ "updatedAt": "2026-12-26T17:06:29.520Z",
  "flags": [
-  {
-   "repo": "openai/tart",
-   "flaggedAt": "2026-09-27T16:10:16.911Z",
-   "zScore": 4.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "vrtmrz/obsidian-livesync",
-   "flaggedAt": "2026-09-27T16:10:17.153Z",
-   "zScore": 16.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "loopx-project/loopx",
-   "flaggedAt": "2026-09-27T16:10:17.362Z",
-   "zScore": 4.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "apple/container",
    "flaggedAt": "2026-09-28T05:46:10.040Z",
@@ -11310,6 +11289,41 @@
    "repo": "Bennettxai/FounderOS",
    "flaggedAt": "2026-12-26T05:54:50.332Z",
    "zScore": 3.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "flaggedAt": "2026-12-26T17:06:28.765Z",
+   "zScore": 8.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "flaggedAt": "2026-12-26T17:06:28.959Z",
+   "zScore": 12.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "amnezia-vpn/amnezia-client",
+   "flaggedAt": "2026-12-26T17:06:29.165Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "flaggedAt": "2026-12-26T17:06:29.370Z",
+   "zScore": 7.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "LiberNT/LiberNT",
+   "flaggedAt": "2026-12-26T17:06:29.519Z",
+   "zScore": 4.7,
    "newAccountShare": null,
    "confirmed": null
   }

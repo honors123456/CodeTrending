@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:54:49.324Z",
+ "updatedAt": "2026-12-26T17:06:28.168Z",
  "entries": {
   "xbtlin/ai-berkshire": {
    "src": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
@@ -4722,8 +4722,8 @@
    "zh": "✨ 开源、免费、一站式 Java 权限认证框架，让鉴权变得简单、优雅！—— 登录认证、权限认证、分布式 Session 会话、微服务网关鉴权、SSO 单点登录、OAuth2.0 统一认证、jwt 集成、API Key 秘钥授权、API 参数签名"
   },
   "78/xiaozhi-esp32": {
-   "src": "An MCP-based chatbot | 一个基于MCP的聊天机器人",
-   "zh": "An MCP-based chatbot | 一个基于MCP的聊天机器人"
+   "src": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+   "zh": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）"
   },
   "jay3-yy/BiliPai": {
    "src": "原生、纯净、可扩展 —— 重新定义你的 B 站体验",
@@ -11264,6 +11264,10 @@
   "thisnick/agent-wechat": {
    "src": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
    "zh": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+  },
+  "Scighost/Starward": {
+   "src": "Game Launcher for miHoYo  -  米家游戏启动器",
+   "zh": "Game Launcher for miHoYo  -  米家游戏启动器"
   }
  }
 }
