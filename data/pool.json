@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:39:43.897Z",
+ "updatedAt": "2026-12-26T05:41:29.224Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -6053,7 +6053,7 @@
    "repo": "asgeirtj/system_prompts_leaks",
    "language": "python",
    "firstSeen": "2026-11-14",
-   "lastSeenOnTrending": "2026-12-20"
+   "lastSeenOnTrending": "2026-12-26"
   },
   {
    "repo": "langchain-ai/langgraph",
@@ -8489,7 +8489,7 @@
    "repo": "openspout/openspout",
    "language": "php",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-26"
   },
   {
    "repo": "phpstan/phpstan-src",
@@ -13336,6 +13336,18 @@
   {
    "repo": "Part-DB/Part-DB-server",
    "language": "php",
+   "firstSeen": "2026-12-26",
+   "lastSeenOnTrending": "2026-12-26"
+  },
+  {
+   "repo": "rmyndharis/OpenWA",
+   "language": "typescript",
+   "firstSeen": "2026-12-26",
+   "lastSeenOnTrending": "2026-12-26"
+  },
+  {
+   "repo": "scinfu/SwiftSoup",
+   "language": "swift",
    "firstSeen": "2026-12-26",
    "lastSeenOnTrending": "2026-12-26"
   }

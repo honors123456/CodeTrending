@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-25T17:53:05.824Z",
+ "updatedAt": "2026-12-26T05:54:50.333Z",
  "flags": [
-  {
-   "repo": "vercel/next.js",
-   "flaggedAt": "2026-09-27T05:41:55.127Z",
-   "zScore": 4.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "openbao/openbao",
-   "flaggedAt": "2026-09-27T05:41:55.366Z",
-   "zScore": 15.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "openai/tart",
    "flaggedAt": "2026-09-27T16:10:16.911Z",
@@ -11303,6 +11289,27 @@
    "repo": "ghorbelhamdi/buddy-android",
    "flaggedAt": "2026-12-25T17:53:05.823Z",
    "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "thesysdev/openui",
+   "flaggedAt": "2026-12-26T05:54:49.958Z",
+   "zScore": 4.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "microsoft/graphrag",
+   "flaggedAt": "2026-12-26T05:54:50.173Z",
+   "zScore": 14.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Bennettxai/FounderOS",
+   "flaggedAt": "2026-12-26T05:54:50.332Z",
+   "zScore": 3.5,
    "newAccountShare": null,
    "confirmed": null
   }
