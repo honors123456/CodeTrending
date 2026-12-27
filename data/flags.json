@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:06:29.520Z",
+ "updatedAt": "2026-12-27T05:46:01.159Z",
  "flags": [
   {
    "repo": "apple/container",
@@ -11324,6 +11324,55 @@
    "repo": "LiberNT/LiberNT",
    "flaggedAt": "2026-12-26T17:06:29.519Z",
    "zScore": 4.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "openai/whisper",
+   "flaggedAt": "2026-12-27T05:46:00.094Z",
+   "zScore": 4.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "FFmpeg/FFmpeg",
+   "flaggedAt": "2026-12-27T05:46:00.306Z",
+   "zScore": 4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "flaggedAt": "2026-12-27T05:46:00.489Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "netbirdio/netbird",
+   "flaggedAt": "2026-12-27T05:46:00.679Z",
+   "zScore": 6.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "flaggedAt": "2026-12-27T05:46:00.810Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "freestylefly/awesome-gpt-image-2",
+   "flaggedAt": "2026-12-27T05:46:00.991Z",
+   "zScore": 6.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "serhii-londar/open-source-mac-os-apps",
+   "flaggedAt": "2026-12-27T05:46:01.159Z",
+   "zScore": 8,
    "newAccountShare": null,
    "confirmed": null
   }

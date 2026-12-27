@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T16:50:06.344Z",
+ "updatedAt": "2026-12-27T05:31:08.439Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -6869,7 +6869,7 @@
    "repo": "chrisryugj/kordoc",
    "language": "typescript",
    "firstSeen": "2026-12-01",
-   "lastSeenOnTrending": "2026-12-01"
+   "lastSeenOnTrending": "2026-12-27"
   },
   {
    "repo": "oxc-project/tsrs",
@@ -12071,7 +12071,7 @@
    "repo": "fabio-rovai/open-ontologies",
    "language": "rust",
    "firstSeen": "2026-12-22",
-   "lastSeenOnTrending": "2026-12-25"
+   "lastSeenOnTrending": "2026-12-27"
   },
   {
    "repo": "henjicc/say-it",
@@ -13109,7 +13109,7 @@
    "repo": "agegr/pi-web",
    "language": "typescript",
    "firstSeen": "2026-12-26",
-   "lastSeenOnTrending": "2026-12-26"
+   "lastSeenOnTrending": "2026-12-27"
   },
   {
    "repo": "BabylonJS/Babylon.js",
@@ -13558,6 +13558,18 @@
   {
    "repo": "ZoneMinder/zoneminder",
    "language": "php",
+   "firstSeen": "2026-12-27",
+   "lastSeenOnTrending": "2026-12-27"
+  },
+  {
+   "repo": "mattprusak/autoresearch-genealogy",
+   "language": "python",
+   "firstSeen": "2026-12-27",
+   "lastSeenOnTrending": "2026-12-27"
+  },
+  {
+   "repo": "grapedjuice/aeri",
+   "language": "rust",
    "firstSeen": "2026-12-27",
    "lastSeenOnTrending": "2026-12-27"
   }
