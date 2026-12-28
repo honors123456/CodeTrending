@@ -1,69 +1,6 @@
 {
- "updatedAt": "2026-12-27T17:39:13.120Z",
+ "updatedAt": "2026-12-28T06:23:18.105Z",
  "flags": [
-  {
-   "repo": "NVIDIA/OpenShell",
-   "flaggedAt": "2026-09-28T19:03:56.201Z",
-   "zScore": 29.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "byoungd/up",
-   "flaggedAt": "2026-09-28T19:03:56.605Z",
-   "zScore": 4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "moeru-ai/airi",
-   "flaggedAt": "2026-09-28T19:03:56.838Z",
-   "zScore": 5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "kangarooking/cangjie-skill",
-   "flaggedAt": "2026-09-28T19:03:57.225Z",
-   "zScore": 3,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "VectifyAI/PageIndex",
-   "flaggedAt": "2026-09-28T19:03:57.526Z",
-   "zScore": 3.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "tgeorgiadis/quiver-launcher",
-   "flaggedAt": "2026-09-28T19:03:57.756Z",
-   "zScore": 56.9,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "elastic/elasticsearch",
-   "flaggedAt": "2026-09-29T06:08:43.474Z",
-   "zScore": 10.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "Pumpkin-MC/Pumpkin",
-   "flaggedAt": "2026-09-29T06:08:43.795Z",
-   "zScore": 22.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "shiyu-coder/Kronos",
-   "flaggedAt": "2026-09-29T06:08:43.976Z",
-   "zScore": 3.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "soxoj/maigret",
    "flaggedAt": "2026-09-30T05:56:14.778Z",
@@ -11247,6 +11184,90 @@
    "repo": "anthropics/claude-code-action",
    "flaggedAt": "2026-12-27T17:39:13.120Z",
    "zScore": 9.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google-ai-edge/mediapipe",
+   "flaggedAt": "2026-12-28T06:23:15.606Z",
+   "zScore": 9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "flaggedAt": "2026-12-28T06:23:15.891Z",
+   "zScore": 3.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "public-apis/public-apis",
+   "flaggedAt": "2026-12-28T06:23:16.145Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "donnemartin/system-design-primer",
+   "flaggedAt": "2026-12-28T06:23:16.360Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Devolutions/UniGetUI",
+   "flaggedAt": "2026-12-28T06:23:16.621Z",
+   "zScore": 10.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "microsoft/BitNet",
+   "flaggedAt": "2026-12-28T06:23:16.899Z",
+   "zScore": 3.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "usestrix/strix",
+   "flaggedAt": "2026-12-28T06:23:17.124Z",
+   "zScore": 5.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "jrouwe/JoltPhysics",
+   "flaggedAt": "2026-12-28T06:23:17.305Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "TokisanGames/Terrain3D",
+   "flaggedAt": "2026-12-28T06:23:17.487Z",
+   "zScore": 6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "crmne/zapfast",
+   "flaggedAt": "2026-12-28T06:23:17.696Z",
+   "zScore": 3.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Wan-Video/Wan2.2",
+   "flaggedAt": "2026-12-28T06:23:17.920Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "EthanYoQ/Pagekin",
+   "flaggedAt": "2026-12-28T06:23:18.105Z",
+   "zScore": 13,
    "newAccountShare": null,
    "confirmed": null
   }
