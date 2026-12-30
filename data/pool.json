@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:45:08.235Z",
+ "updatedAt": "2026-12-30T06:01:57.939Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -3917,7 +3917,7 @@
    "repo": "schollz/croc",
    "language": "go",
    "firstSeen": "2026-07-13",
-   "lastSeenOnTrending": "2026-12-11"
+   "lastSeenOnTrending": "2026-12-30"
   },
   {
    "repo": "AndroidIDEOfficial/AndroidIDE",
@@ -8435,7 +8435,7 @@
    "repo": "AbrahamPaulJ/nightmare-mobile",
    "language": "kotlin",
    "firstSeen": "2026-12-08",
-   "lastSeenOnTrending": "2026-12-08"
+   "lastSeenOnTrending": "2026-12-30"
   },
   {
    "repo": "libre-tube/LibreTube",
@@ -14248,6 +14248,12 @@
   {
    "repo": "Catrobat/Catroweb",
    "language": "php",
+   "firstSeen": "2026-12-30",
+   "lastSeenOnTrending": "2026-12-30"
+  },
+  {
+   "repo": "anomalyco/blood",
+   "language": "c",
    "firstSeen": "2026-12-30",
    "lastSeenOnTrending": "2026-12-30"
   }
