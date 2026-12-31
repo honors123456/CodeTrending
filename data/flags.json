@@ -1,34 +1,6 @@
 {
- "updatedAt": "2026-12-30T18:43:12.503Z",
+ "updatedAt": "2026-12-31T06:22:57.493Z",
  "flags": [
-  {
-   "repo": "kestra-io/kestra",
-   "flaggedAt": "2026-10-02T05:57:18.534Z",
-   "zScore": 5.2,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "Effect-TS/effect",
-   "flaggedAt": "2026-10-02T05:57:18.743Z",
-   "zScore": 11.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "cloudflare/cloudflare-os",
-   "flaggedAt": "2026-10-02T05:57:19.067Z",
-   "zScore": 9.8,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "meituan-longcat/LongCat-Video",
-   "flaggedAt": "2026-10-02T05:57:19.325Z",
-   "zScore": 3.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "google/skills",
    "flaggedAt": "2026-10-02T17:02:34.690Z",
@@ -11317,6 +11289,181 @@
    "repo": "elviscjn-cjn/antigravity-context-viewer",
    "flaggedAt": "2026-12-30T06:21:51.274Z",
    "zScore": 5.2,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "krahets/hello-algo",
+   "flaggedAt": "2026-12-31T06:22:53.179Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Sonarr/Sonarr",
+   "flaggedAt": "2026-12-31T06:22:53.459Z",
+   "zScore": 12.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "iamgio/quarkdown",
+   "flaggedAt": "2026-12-31T06:22:53.621Z",
+   "zScore": 27.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "3b1b/manim",
+   "flaggedAt": "2026-12-31T06:22:53.790Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "flaggedAt": "2026-12-31T06:22:53.984Z",
+   "zScore": 3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Snailclimb/JavaGuide",
+   "flaggedAt": "2026-12-31T06:22:54.156Z",
+   "zScore": 4.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "flaggedAt": "2026-12-31T06:22:54.336Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "flaggedAt": "2026-12-31T06:22:54.544Z",
+   "zScore": 8.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "iptv-org/iptv",
+   "flaggedAt": "2026-12-31T06:22:54.801Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "paperclipai/paperclip",
+   "flaggedAt": "2026-12-31T06:22:55.018Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "flaggedAt": "2026-12-31T06:22:55.138Z",
+   "zScore": 7.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "t8y2/dbx",
+   "flaggedAt": "2026-12-31T06:22:55.278Z",
+   "zScore": 4.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "AprilNEA/OpenLogi",
+   "flaggedAt": "2026-12-31T06:22:55.448Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "flaggedAt": "2026-12-31T06:22:55.610Z",
+   "zScore": 4.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "Anil-matcha/Open-Generative-AI",
+   "flaggedAt": "2026-12-31T06:22:55.783Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "DeanChensj/jiangshan-map",
+   "flaggedAt": "2026-12-31T06:22:55.927Z",
+   "zScore": 3.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "algorithm-visualizer/algorithm-visualizer",
+   "flaggedAt": "2026-12-31T06:22:56.091Z",
+   "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "maillab/cloud-mail",
+   "flaggedAt": "2026-12-31T06:22:56.360Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "ChrisMack32/Locus",
+   "flaggedAt": "2026-12-31T06:22:56.503Z",
+   "zScore": 24.3,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "google-gemini/gemini-api-cli",
+   "flaggedAt": "2026-12-31T06:22:56.660Z",
+   "zScore": 3.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "rushiranpise/Shizuku-Next",
+   "flaggedAt": "2026-12-31T06:22:56.842Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "DouyinFE/semi-design",
+   "flaggedAt": "2026-12-31T06:22:57.004Z",
+   "zScore": 13.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "FortoGraphy/prism-download-manager",
+   "flaggedAt": "2026-12-31T06:22:57.165Z",
+   "zScore": 3.7,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "onehumanbeing/esp32-iphone-agent",
+   "flaggedAt": "2026-12-31T06:22:57.338Z",
+   "zScore": 6.5,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "fahadalijaved/OneOS",
+   "flaggedAt": "2026-12-31T06:22:57.492Z",
+   "zScore": 4.6,
    "newAccountShare": null,
    "confirmed": null
   }

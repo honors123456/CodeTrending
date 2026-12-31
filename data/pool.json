@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:23:45.400Z",
+ "updatedAt": "2026-12-31T06:02:28.847Z",
  "entries": [
   {
    "repo": "pytorch/pytorch",
@@ -1205,7 +1205,7 @@
    "repo": "XTLS/Xray-core",
    "language": "go",
    "firstSeen": "2026-07-04",
-   "lastSeenOnTrending": "2026-12-25"
+   "lastSeenOnTrending": "2026-12-31"
   },
   {
    "repo": "router-for-me/CLIProxyAPI",
@@ -13091,7 +13091,7 @@
    "repo": "agegr/pi-web",
    "language": "typescript",
    "firstSeen": "2026-12-26",
-   "lastSeenOnTrending": "2026-12-30"
+   "lastSeenOnTrending": "2026-12-31"
   },
   {
    "repo": "BabylonJS/Babylon.js",
@@ -14410,6 +14410,18 @@
   {
    "repo": "froxlor/froxlor",
    "language": "php",
+   "firstSeen": "2026-12-31",
+   "lastSeenOnTrending": "2026-12-31"
+  },
+  {
+   "repo": "cx342662/CatTV",
+   "language": "kotlin",
+   "firstSeen": "2026-12-31",
+   "lastSeenOnTrending": "2026-12-31"
+  },
+  {
+   "repo": "lottie-react-native/lottie-react-native",
+   "language": "kotlin",
    "firstSeen": "2026-12-31",
    "lastSeenOnTrending": "2026-12-31"
   }
