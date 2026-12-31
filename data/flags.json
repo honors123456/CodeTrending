@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-31T06:22:57.493Z",
+ "updatedAt": "2026-12-31T19:00:07.954Z",
  "flags": [
-  {
-   "repo": "google/skills",
-   "flaggedAt": "2026-10-02T17:02:34.690Z",
-   "zScore": 3.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "getsentry/sentry",
-   "flaggedAt": "2026-10-02T17:02:34.946Z",
-   "zScore": 16.6,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "Panniantong/Agent-Reach",
    "flaggedAt": "2026-10-03T05:40:02.404Z",
@@ -11464,6 +11450,48 @@
    "repo": "fahadalijaved/OneOS",
    "flaggedAt": "2026-12-31T06:22:57.492Z",
    "zScore": 4.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "open-webui/open-webui",
+   "flaggedAt": "2026-12-31T19:00:07.005Z",
+   "zScore": 3.6,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "DavidHDev/react-bits",
+   "flaggedAt": "2026-12-31T19:00:07.234Z",
+   "zScore": 9.9,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "flaggedAt": "2026-12-31T19:00:07.427Z",
+   "zScore": 3.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "hatchet-dev/hatchet",
+   "flaggedAt": "2026-12-31T19:00:07.615Z",
+   "zScore": 16,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "sansan0/TrendRadar",
+   "flaggedAt": "2026-12-31T19:00:07.789Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "jazzenchen/agent-hud-open",
+   "flaggedAt": "2026-12-31T19:00:07.953Z",
+   "zScore": 6.4,
    "newAccountShare": null,
    "confirmed": null
   }
