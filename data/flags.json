@@ -1,41 +1,6 @@
 {
- "updatedAt": "2027-01-01T19:12:17.527Z",
+ "updatedAt": "2027-01-02T06:16:13.966Z",
  "flags": [
-  {
-   "repo": "pingdotgg/t3code",
-   "flaggedAt": "2026-10-04T06:12:39.174Z",
-   "zScore": 5.1,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "numpy/numpy",
-   "flaggedAt": "2026-10-04T06:12:39.343Z",
-   "zScore": 6.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "Joooook/12306-mcp",
-   "flaggedAt": "2026-10-04T06:12:39.506Z",
-   "zScore": 16.7,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "python/cpython",
-   "flaggedAt": "2026-10-04T06:12:39.697Z",
-   "zScore": 4.4,
-   "newAccountShare": null,
-   "confirmed": null
-  },
-  {
-   "repo": "DuarteSantos8/openGym",
-   "flaggedAt": "2026-10-04T06:12:39.828Z",
-   "zScore": 3.5,
-   "newAccountShare": null,
-   "confirmed": null
-  },
   {
    "repo": "caddyserver/caddy",
    "flaggedAt": "2026-10-04T16:18:07.763Z",
@@ -11401,6 +11366,48 @@
    "repo": "datahub-project/datahub",
    "flaggedAt": "2027-01-01T19:12:17.527Z",
    "zScore": 18.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "LadybirdBrowser/ladybird",
+   "flaggedAt": "2027-01-02T06:16:12.741Z",
+   "zScore": 4.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "garrytan/gbrain",
+   "flaggedAt": "2027-01-02T06:16:13.006Z",
+   "zScore": 6.8,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "XiaoYouChR/Ghost-Downloader-3",
+   "flaggedAt": "2027-01-02T06:16:13.208Z",
+   "zScore": 5.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "flaggedAt": "2027-01-02T06:16:13.406Z",
+   "zScore": 9.1,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "NVIDIA/SkillEvaluator",
+   "flaggedAt": "2027-01-02T06:16:13.733Z",
+   "zScore": 5.4,
+   "newAccountShare": null,
+   "confirmed": null
+  },
+  {
+   "repo": "storytold/craft-anything",
+   "flaggedAt": "2027-01-02T06:16:13.965Z",
+   "zScore": 6.4,
    "newAccountShare": null,
    "confirmed": null
   }
